@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Food Waste Reduction Website</title>
+  <style>
+    body, html {
+      margin: 0; padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #f2f7f2;
+      color: #333;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: stretch;
+      padding: 20px;
+    }
+    main {
+      display: flex;
+      gap: 40px;
+      max-width: 1200px;
+      width: 100%;
+      height: 100%;
+    }
+    .intro {
+      flex: 1;
+      background: white;
+      padding: 30px 40px;
+      border-radius: 15px;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+      overflow-y: auto;
+    }
+    .intro h2 {
+      color: #2e7d32;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+    .intro h3 {
+      color: #4caf50;
+      margin-top: 0;
+    }
+    .intro p {
+      margin-bottom: 1em;
+      line-height: 1.5;
+      font-size: 1rem;
+      color: #3a3a3a;
+    }
+    .content-block {
+      display: flex;
+      gap: 20px;
+      margin-bottom: 25px;
+      align-items: center;
+    }
+    .content-block img {
+      width: 160px;
+      height: 120px;
+      object-fit: cover;
+      border-radius: 12px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      flex-shrink: 0;
+    }
+    .content-block .text {
+      flex: 1;
+      font-size: 1rem;
+      line-height: 1.5;
+      color: #3a3a3a;
+    }
+    .chatbot-container {
+      width: 400px;
+      height: 100%;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.1);
+      background: white;
+    }
+    iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+    @media (max-width: 900px) {
+      main {
+        flex-direction: column;
+      }
+      .chatbot-container {
+        width: 100%;
+        height: 350px;
+        margin-top: 20px;
+      }
+      .content-block {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      .content-block img {
+        width: 100%;
+        height: auto;
+        max-height: 180px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <main>
+    <!-- Left intro content -->
+    <section class="intro" aria-label="Website introduction">
+      <h2>Welcome to Food Waste Reduction</h2>
+      <p>Reducing food waste is crucial for saving money, protecting the environment, and ensuring sustainable food systems. Here’s how we can help you make smarter choices at home.</p>
+
+      <div class="content-block">
+        <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=600&q=80" alt="Fresh vegetables in fridge" />
+        <div class="text">
+          <h3>Smart Food Storage</h3>
+          <p>Properly storing your fruits, vegetables, dairy, and leftovers extends their freshness and reduces spoilage. Learn how to store different types of food to keep them fresh longer.</p>
+        </div>
+      </div>
+
+      <div class="content-block">
+        <img src="image.png" alt="Leftover food in containers" />
+        <div class="text">
+          <h3>Creative Leftover Recipes</h3>
+          <p>Transform your leftovers into delicious new meals like soups, stir-fries, or baked dishes. This reduces waste and saves time in the kitchen.</p>
+        </div>
+      </div>
+
+      <div class="content-block">
+        <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=600&q=80" alt="Compost bin with food scraps" />
+        <div class="text">
+          <h3>Composting</h3>
+          <p>Food scraps like vegetable peels and coffee grounds can be composted to enrich your garden soil, divert waste from landfills, and reduce greenhouse gas emissions.</p>
+        </div>
+      </div>
+
+      <div class="content-block">
+        <img src="image2.png" alt="Hands donating canned food" />
+        <div class="text">
+          <h3>Food Donation</h3>
+          <p>Help your community by donating surplus food to local food banks and charities. Learn what foods are safe to donate and how to get involved.</p>
+        </div>
+      </div>
+
+      <p>Start chatting with our assistant on the right to get personalized tips and answers!</p>
+    </section>
+
+    <!-- Right chatbot iframe -->
+    <section class="chatbot-container" aria-label="Chatbot interface">
+      <!-- Replace the src URL below with your Gradio app URL or localhost if running locally -->
+      <iframe src="http://localhost:7860" title="Food Waste Chatbot"></iframe>
+    </section>
+  </main>
+
+</body>
+</html>
+
+
